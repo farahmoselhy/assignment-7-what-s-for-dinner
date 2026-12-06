@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner?</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <main class="container-fluid recipe-page">
+        <div class="row g-4">
+
+
+            <section class="col-lg-5">
+                <div class="recipe-image-wrapper">
+                    <img id="recipeImage" src="" alt="Recipe">
+
+                    <div class="rating-badge">
+                        <i class="fa-solid fa-star"></i>
+                        <strong id="rating"></strong>
+                        <span id="reviews"></span>
+                    </div>
+
+                    <div class="quick-info">
+                        <div class="quick-info-item">
+                            <i class="fa-solid fa-clock prep-icon"></i>
+                            <span>Prep Time</span>
+                            <strong id="prepTime"></strong>
+                        </div>
+
+                        <div class="quick-info-item">
+                            <i class="fa-solid fa-fire-burner cook-icon"></i>
+                            <span>Cook Time</span>
+                            <strong id="cookTime"></strong>
+                        </div>
+
+                        <div class="quick-info-item">
+                            <i class="fa-solid fa-users servings-icon"></i>
+                            <span>Servings</span>
+                            <strong id="servings"></strong>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="col-lg-7">
+                <div class="recipe-information">
+
+                    <header class="recipe-header">
+                        <div class="recipe-heading">
+                            <div class="recipe-tags">
+                                <span id="difficulty" class="difficulty-tag"></span>
+                                <span id="category" class="category-tag"></span>
+                            </div>
+
+                            <h1 id="recipeName"></h1>
+                            <p id="recipeDescription"></p>
+                        </div>
+
+                        <div class="header-buttons">
+                            <button class="header-icon-button" id="bookmarkBtn"
+                                    type="button" aria-label="Bookmark recipe">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </button>
+                            <button class="header-icon-button" id="shareBtn"
+                                    type="button" aria-label="Share recipe">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </button>
+                        </div>
+                    </header>
+
+
+                    <div id="warningBox" class="warning-box d-none">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        <div>
+                            <strong>Extended Preparation Time</strong>
+                            <p id="warningText"></p>
+                        </div>
+                    </div>
+
+                    <nav class="recipe-tabs" aria-label="Recipe information">
+                        <button class="recipe-tab active" type="button" data-tab="ingredients">
+                            <i class="fa-solid fa-list-check"></i>
+                            <span>Ingredients</span>
+                        </button>
+
+                        <button class="recipe-tab" type="button" data-tab="instructions">
+                            <i class="fa-solid fa-book-open"></i>
+                            <span>Instructions</span>
+                        </button>
+
+                        <button class="recipe-tab" type="button" data-tab="nutrition">
+                            <i class="fa-solid fa-chart-pie"></i>
+                            <span>Nutrition</span>
+                        </button>
+
+                        <button class="recipe-tab" type="button" data-tab="tips">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <span>Chef's Tips</span>
+                        </button>
+                    </nav>
+
+                    <div id="tabContent" class="tab-content-area"></div>
+
+                    <div class="try-another-wrapper">
+                        <button id="randomBtn" class="try-another-button" type="button">
+                            <i class="fa-solid fa-rotate"></i>
+                            Try Another Recipe
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
